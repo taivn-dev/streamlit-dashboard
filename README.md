@@ -2,7 +2,7 @@
 
 A simple Streamlit dashboard to visualize YouTube channel metrics from `example_data.csv`.
 
-<img src="/images/app-screenshot.png">
+<img src="/images/app-screenshoot.png">
 
 ---
 
