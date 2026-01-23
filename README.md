@@ -1,15 +1,16 @@
-# Dashboard Kit
+# Youtube Dashboard Kit
 
-A simple Streamlit dashboard to visualize YouTube channel metrics from `example_data.csv`.
+A simple Streamlit dashboard to visualize YouTube channel metrics from uploaded CSV files.
 
 <img src="/images/app-screenshoot.png">
 
 ---
 
 ## 🚀 Description
-The application reads data from `example_data.csv`, aggregates it by time frame (Daily / Weekly / Monthly / Quarterly), and displays metrics: Subscribers, Views, Watch Hours, Likes, Comments, Shares along with corresponding charts.
+The application allows users to upload a CSV file, validates its format (ensuring required columns like DATE, VIEWS, WATCH_HOURS, etc.), and then aggregates the data by time frame (Daily / Weekly / Monthly / Quarterly) to display metrics: Subscribers, Views, Watch Hours, Likes, Comments, Shares along with corresponding charts. A sample file (`example_data.csv`) is available for download to guide the expected format.
 
 ## ✨ Features
+- **File upload & validation** — Upload a CSV file and automatically check for required columns (DATE, VIEWS, WATCH_HOURS, SUBSCRIBERS_GAINED, SUBSCRIBERS_LOST, LIKES, COMMENTS, SHARES). Download a sample file for reference.
 - **Data filtering & date range selection** — Quickly narrow results by start/end date and choose a timeframe (Daily/Weekly/Monthly/Quarterly) for aggregation.
 - **Multiple chart types** — Visualize metrics with interactive **Bar**, **Line**, or **Area** charts and inspect values using hover tooltips.
 - **Key metrics summary** — View All-Time and Selected Duration summaries for Subscribers, Views, Watch Hours, Likes, Comments, and Shares.
@@ -28,24 +29,34 @@ The application reads data from `example_data.csv`, aggregates it by time frame 
 
 
 ## 📦 Installation
-1. Open a terminal and create a virtual environment (recommended):
 
-```powershell
-python -m venv venv
-venv\Scripts\activate
-```
+1. Create a virtual environment (recommended):
+
+   - On Windows:
+
+     ```powershell
+     python -m venv venv
+     venv\Scripts\activate
+     ```
+
+   - On macOS/Linux:
+
+     ```bash
+     python -m venv venv
+     source venv/bin/activate
+     ```
 
 2. Install dependencies:
 
-```powershell
-pip install -r requirements.txt
-```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-> If `requirements.txt` is missing, install the minimum required packages:
+   > If `requirements.txt` is missing, install the minimum required packages:
 
-```powershell
-pip install streamlit pandas
-```
+   ```bash
+   pip install streamlit pandas
+   ```
 
 
 ## ▶️ Running the app
